@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalkulator Usaha Offline</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="libs/fontawesome.css">
+<script src="libs/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<div id="home-page" class="page">
+    <h1>Kalkulator Usaha Offline</h1>
+    <button onclick="switchPage('hpp-page')">Hitung HPP</button>
+    <button onclick="switchPage('price-page')">Hitung Harga Jual</button>
+</div>
+
+<div id="hpp-page" class="page hidden">
+    <button onclick="switchPage('home-page')">← Kembali</button>
+
+    <input id="hpp-bahan" type="number" placeholder="Biaya Bahan">
+    <input id="hpp-gaji" type="number" placeholder="Gaji" value="0">
+    <input id="hpp-lain" type="number" placeholder="Biaya Lain" value="0">
+    <input id="hpp-qty" type="number" placeholder="Jumlah Produk">
+
+    <button onclick="calculateHPP()">Hitung</button>
+
+    <div id="result-hpp" class="result hidden">
+        <p id="display-hpp-unit"></p>
+        <p id="display-hpp-total"></p>
+        <button onclick="exportPDF('result-hpp','HPP')">PDF</button>
+    </div>
+</div>
+
+<div id="price-page" class="page hidden">
+    <button onclick="switchPage('home-page')">← Kembali</button>
+
+    <input id="price-hpp" type="number" placeholder="HPP">
+    <input id="price-margin" type="number" placeholder="Margin %">
+
+    <button onclick="calculatePrice()">Hitung</button>
+
+    <div id="result-price" class="result hidden">
+        <p id="display-price-final"></p>
+        <p id="display-price-profit"></p>
+        <button onclick="exportPDF('result-price','Harga-Jual')">PDF</button>
+    </div>
+</div>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/6281232026942" class="wa">WA</a>
+
+<script src="script.js"></script>
+</body>
+</html>

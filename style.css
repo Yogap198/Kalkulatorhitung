@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background:#f1f5f9;
+    padding:20px;
+}
+
+.page { max-width:400px; margin:auto; }
+.hidden { display:none; }
+
+button {
+    width:100%;
+    padding:12px;
+    margin:6px 0;
+    border:none;
+    border-radius:10px;
+    background:#0d9488;
+    color:white;
+    font-weight:bold;
+}
+
+input {
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.result {
+    background:white;
+    padding:12px;
+    border-radius:12px;
+    margin-top:10px;
+}
+
+.wa {
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    padding:14px;
+    border-radius:50%;
+    text-decoration:none;
+}
